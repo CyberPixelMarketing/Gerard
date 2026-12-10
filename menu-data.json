@@ -24,31 +24,31 @@
      "en": "French Breakfast",
      "ar": "الفطور الفرنسي",
      "p": 38,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/718207BC-D2A3-4E9D-9922-D5B30856B6AA.jpg?v=1703618997",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/bfa8f7e7-2804-42f7-aa6a-8c8c2dc36724.jpg?v=1794745788",
+     "d": "Eggs (your way), French toast, yogurt with granola and fruit, fresh fruit plate, jam, honey, butter, zaatar croissant, cheese croissant and a bread basket.",
+     "dAr": "بيض (حسب الطلب)، فرنش توست، زبادي جرانولا بالفواكه، صحن فواكه طازج، مربى، عسل، زبدة، كروسان زعتر وكروسان جبنة، سلة خبز."
     },
     {
      "en": "Arabic Breakfast",
      "ar": "الفطور العربي",
      "p": 38,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/5E35C359-1B74-4D0F-988D-1EBDB277AB48.jpg?v=1703755371",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/c5ac9630-b5f1-43b4-97cf-7b375277536b.jpg?v=1794745827",
+     "d": "Eggs (your way), labneh with olive oil, mixed cheese plate, fruit jam, honey, butter, olives, vegetable plate, halawa with tahini and a bread basket.",
+     "dAr": "بيض (حسب الطلب)، لبنة بزيت الزيتون، صحن أجبان مشكلة، مربى فواكه، عسل، زبدة، صحن زيتون، صحن خضار، حلاوة بالطحينة، سلة خبز."
     },
     {
      "en": "Gerard Breakfast",
      "ar": "فطور جيرارد",
      "p": 48,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/F5AB3CAF-295A-4E19-B4E4-D3D2B7E01DEB.jpg?v=1703619118",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/5d5a8fe6-7001-4127-a8a8-0856d64ce61e.jpg?v=1794745861",
+     "d": "Eggs (your way), foul medames, yogurt with granola and fruit, fresh fruit plate, jam, honey, butter, labneh with olive oil, mixed cheese plate, halawa with tahini, olives, vegetable plate, zaatar croissant, cheese croissant and a bread basket.",
+     "dAr": "بيض (حسب الطلب)، فول مدمس، زبادي جرانولا بالفواكه، صحن فواكه طازج، مربى، عسل، زبدة، لبنة بزيت الزيتون، صحن أجبان مشكلة، حلاوة طحينية، زيتون، صحن خضار، كروسان زعتر وكروسان جبنة، سلة خبز."
     },
     {
      "en": "Gerard's Arabic Breakfast for Two",
      "ar": "فطور جيرارد العربي لشخصين",
      "p": 49,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_7257392d-566a-4693-bb06-cec157ec778f.jpg?v=1763583360",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/a0285040-806e-408f-afa3-a1f48654673d.jpg?v=1794745885",
      "d": "",
      "dAr": ""
     },
@@ -56,23 +56,23 @@
      "en": "Shakshuka",
      "ar": "شكشوكة",
      "p": 29,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/4518EE27-85FA-4A71-8E3D-82CC7CF72C4E.jpg?v=1701456806",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/ffb01b00-289f-4035-bf65-101f666816f3.jpg?v=1794745912",
+     "d": "Tomatoes, onions and eggs with Gerard's special sauce.",
+     "dAr": "بندورة وبصل وبيض مع صلصة جيرارد الخاصة."
     },
     {
      "en": "Halloumi Zaatar Wrap",
      "ar": "راب حلوم وزعتر",
      "p": 30,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/3_19.jpg?v=1697470497",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/17121504-5857-44e8-ac36-f73f52c0f9ef.jpg?v=1794745295",
+     "d": "Halloumi, zaatar, tortilla, mayonnaise, lettuce, tomato and cheese.",
+     "dAr": "حلوم، زعتر، خبز تورتيلا، مايونيز، خس، طماطم وجبنة."
     },
     {
      "en": "French Toast",
      "ar": "فرنش توست",
      "p": 32,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_80bc6a3d-e3e2-479b-b0bd-72e30458c2b1.jpg?v=1763537826",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/f02159d1-4dc5-410e-9be8-f270758532dc.jpg?v=1794745939",
      "d": "",
      "dAr": ""
     },
@@ -80,7 +80,7 @@
      "en": "Greek Yogurt Granola with Fruit",
      "ar": "زبادي يوناني وجرانولا مع فواكه",
      "p": 29,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_4e0b0a9a-f05c-4ca3-a762-eb3d4ed9dba3.jpg?v=1763537854",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/186e164e-ca39-4601-be6d-1358d4a2d636.jpg?v=1794745963",
      "d": "",
      "dAr": ""
     },
@@ -88,15 +88,15 @@
      "en": "Grilled Halloumi with Fresh Greens",
      "ar": "حلوم مشوي مع الخضرة الطازجة",
      "p": 28,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/6C18516C-04FF-4543-92C4-F319A7E95469.jpg?v=1701611050",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/dcfb70f7-6358-4caa-933b-8f036dc2c7b5.jpg?v=1794745711",
+     "d": "Grilled halloumi with fresh rocca leaves and tomatoes.",
+     "dAr": "قطع الحلوم المشوي مع أوراق الجرجير الطازجة والبندورة."
     },
     {
      "en": "Croissant, Boiled Eggs with Thyme and Cheese",
      "ar": "كرواسان مع بيض مسلوق وزعتر وجبنة",
      "p": 26,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_e569259b-397d-4796-a134-bdca1a5ae4e0.jpg?v=1763420088",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/c02dd85b-8e14-4ec7-9147-f1cca8784102.jpg?v=1794746004",
      "d": "",
      "dAr": ""
     },
@@ -104,7 +104,7 @@
      "en": "Manaqesh Zaatar",
      "ar": "منقوشة زعتر",
      "p": 12,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/70BF8A4F-AB17-4432-ABC1-25CC5BC065AA.jpg?v=1705774841",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/e31f2f95-0141-4df2-9320-7f71dfcb462b.jpg?v=1794944394",
      "d": "",
      "dAr": ""
     },
@@ -112,15 +112,7 @@
      "en": "Manaqesh Cheese",
      "ar": "منقوشة جبنة",
      "p": 16,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-6010.jpg?v=1705774661",
-     "d": "",
-     "dAr": ""
-    },
-    {
-     "en": "Omelette Plate",
-     "ar": "صحن أومليت",
-     "p": 20,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/2636BE54-7E9F-481B-93C4-4636575BCC3A.jpg?v=1697546781",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/19eb59fd-61e7-4900-a270-288bcf582e9b.jpg?v=1794944423",
      "d": "",
      "dAr": ""
     },
@@ -128,7 +120,7 @@
      "en": "Omelette Plate with Vegetables",
      "ar": "صحن أومليت مع خضار",
      "p": 25,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/4D79FA3E-E680-4D2E-8AC3-D86659B221C7.jpg?v=1697546803",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/8310c110-0a0b-4841-b07a-32adbfaef21d.jpg?v=1794943937",
      "d": "",
      "dAr": ""
     },
@@ -136,7 +128,7 @@
      "en": "Zaatar Croissant",
      "ar": "كرواسان زعتر",
      "p": 15,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/zaatarcrossian12.jpg?v=1697546658",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/eb1fb12c-87ef-4c43-a851-a6dc5f92257e.jpg?v=1794943967",
      "d": "",
      "dAr": ""
     },
@@ -144,7 +136,7 @@
      "en": "Croissant with Cheese and Turkey Omelette",
      "ar": "كرواسان مع أومليت جبنة وتركي",
      "p": 30,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/cheeseturkeyeggs28.jpg?v=1697447312",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/fbaec469-577a-4512-a4bf-4ca07ce63046.jpg?v=1794943993",
      "d": "",
      "dAr": ""
     },
@@ -152,7 +144,7 @@
      "en": "Cheese Croissant",
      "ar": "كرواسان جبنة",
      "p": 15,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-2748.webp?v=1697546529",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/b191f4f6-d763-4f4c-9a8f-24887a924fde.jpg?v=1794944023",
      "d": "",
      "dAr": ""
     },
@@ -160,7 +152,7 @@
      "en": "Almond Croissant",
      "ar": "كرواسان لوز",
      "p": 17,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-20231017-WA0003.jpg?v=1697544628",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/5cedd33f-4253-4c87-bb3e-c637ce06a2e6.jpg?v=1794944052",
      "d": "",
      "dAr": ""
     },
@@ -168,7 +160,7 @@
      "en": "Plain Croissant",
      "ar": "كرواسان سادة",
      "p": 12,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-20231017-WA0001_edit_150091550575242.jpg?v=1697543896",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/b191f4f6-d763-4f4c-9a8f-24887a924fde.jpg?v=1794944023",
      "d": "",
      "dAr": ""
     },
@@ -176,7 +168,7 @@
      "en": "Pistachio Croissant",
      "ar": "كرواسان فستق",
      "p": 28,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/8614EC4D-E1D7-44A6-AA90-DD2B98809FE7.jpg?v=1698148507",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/8595547f-840c-47e0-8897-73b42b689b64.jpg?v=1794944123",
      "d": "",
      "dAr": ""
     },
@@ -192,7 +184,7 @@
      "en": "Kinder Croissant",
      "ar": "كرواسان كيندر",
      "p": 28,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/9B18A58C-3A1B-4AE3-9DCD-4505EB4E3497.jpg?v=1698148617",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/00839abb-9e5c-4ff3-b467-16ab2bfe2fea.jpg?v=1794944278",
      "d": "",
      "dAr": ""
     },
@@ -200,7 +192,7 @@
      "en": "Nutella Croissant",
      "ar": "كرواسان نوتيلا",
      "p": 28,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/25C4625E-535E-4439-ADFE-C2512F23B3FC.jpg?v=1698148749",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/924a4695-0db9-4de3-95a4-205170a348ef.jpg?v=1794944318",
      "d": "",
      "dAr": ""
     },
@@ -208,9 +200,9 @@
      "en": "Sliced Cheese with Tomato, Served with Fries",
      "ar": "سليس تشيز مع طماطم يقدم مع بطاطا مقلية",
      "p": 28,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/3_15.jpg?v=1697458361",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/5dba95a2-3f5c-48bd-bc46-899342179441_fb11ff95-5480-45b7-9fc1-9c6ef3fc4640.jpg?v=1794745391",
+     "d": "Toasted bread, mayonnaise, lettuce, tomato and cheese, served with fries.",
+     "dAr": "خبز محمص، مايونيز، خس، طماطم وجبنة، يقدم مع البطاطا المقلية."
     },
     {
      "en": "Manaqesh Labneh with Vegetables",
@@ -232,31 +224,31 @@
      "en": "Greek Salad",
      "ar": "سلطة يونانية",
      "p": 33,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_b5253e8e-9c60-4333-bd6a-3c3dc67778cd.jpg?v=1697551218",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/c70579e4-da7c-493b-b6b8-48531d891983.jpg?v=1794746072",
+     "d": "Iceberg lettuce, tri-colour peppers, cherry tomatoes, feta, black olives, cucumber and lemon dressing.",
+     "dAr": "خس آيسبرغ، فليفلة ملونة، طماطم كرزية، جبنة فيتا، زيتون أسود، خيار وصوص الليمون."
     },
     {
      "en": "Caesar Salad",
      "ar": "سلطة سيزر",
      "p": 35,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9316.webp?v=1763477942",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/55312489-f2b1-495d-9382-60ebd0093d78.jpg?v=1794746096",
+     "d": "Iceberg lettuce, croutons and Caesar dressing. Optional: cucumber, cherry tomatoes, black olives.",
+     "dAr": "خس آيسبرغ، قطع خبز محمص وصوص السيزر. إضافات اختيارية: خيار، طماطم كرزية، زيتون أسود."
     },
     {
      "en": "Beetroot Salad",
      "ar": "سلطة شمندر",
      "p": 38,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/1D375AEF-22CB-4141-961D-64CAD4C1DDB4.jpg?v=1701611215",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/4beeb761-27e7-4dbb-a9e8-3357c6ca47ec.jpg?v=1794746119",
+     "d": "Beetroot, rocca, green apple, orange, walnuts, feta and glaze dressing. Optional: onion.",
+     "dAr": "شمندر، جرجير، تفاح أخضر، برتقال، جوز، جبنة فيتا وصوص الجليز. إضافة اختيارية: بصل."
     },
     {
      "en": "Fattoush Salad",
      "ar": "سلطة فتوش",
      "p": 29,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/71BEBD76-E2BF-4A6F-87D5-4ACDD2B0FF29.jpg?v=1720979426",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/56fdad93-fd2f-497a-9c40-0fec637cbbc8.jpg?v=1794746144",
      "d": "",
      "dAr": ""
     },
@@ -264,41 +256,41 @@
      "en": "Lebanese Tabbouleh",
      "ar": "تبولة لبنانية",
      "p": 26,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/7F4AF4C7-3609-49A9-90F0-5109962C6FA2.jpg?v=1724086762",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/d15f42dd-dabb-4cc6-b7cf-86a83b1f6a4e.jpg?v=1794746169",
+     "d": "Fine bulgur, parsley, tomato, onion, mint and pomegranate.",
+     "dAr": "برغل ناعم، بقدونس، بندورة، بصل، نعناع، رمان."
     },
     {
      "en": "Halloumi Salad",
      "ar": "سلطة حلوم",
      "p": 36,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/94646503-910F-4FCE-9FEB-17481968CC6E.jpg?v=1701610762",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/9bfcfc62-560a-477a-8cef-da3aa31af260.jpg?v=1794746193",
+     "d": "Halloumi, fresh rocca, orange slices, cherry tomatoes and walnuts.",
+     "dAr": "حلوم وأوراق الجرجير الطازجة وشرائح البرتقال والبندورة الكرزية مع حبات الجوز."
     },
     {
      "en": "Mexican Salad with Doritos",
      "ar": "السلطة المكسيكية بالدوريتوس",
      "p": 36,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/CFC2DEF8-8DAB-4679-B2F6-3898CF3CAF7F.jpg?v=1704728631",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/cffde004-2930-44e0-a623-56bb18895330.jpg?v=1794746233",
+     "d": "Fresh lettuce, coloured peppers, black olives, Mexican red beans, corn and avocado slices with a special sauce, topped with Doritos and Parmesan.",
+     "dAr": "خليط مميز من أوراق الخس الطازج والفليفلة الملونة والزيتون الأسود مع الفاصولياء الحمراء المكسيكية والذرة وشرائح الأفوكادو مع الصوص الخاص، ويعلوها الدوريتوس وجبنة البارميزان."
     },
     {
      "en": "Quinoa Salad",
      "ar": "سلطة كينوا",
      "p": 33,
-     "img": "",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/c8b8701f-9bd3-4e48-a16e-305d57898828.jpg?v=1794746271",
+     "d": "Iceberg lettuce, chickpeas, sweet corn, quinoa, peppers, parsley, cucumber and yellow mustard vinaigrette.",
+     "dAr": "خس آيسبرغ، حمص، ذرة حلوة، كينوا، فليفلة، بقدونس، خيار وصوص الخردل الأصفر."
     },
     {
      "en": "Tuna Salad",
      "ar": "سلطة تونة",
      "p": 37,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/tunasalad37.jpg?v=1697297984",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/7dc16d2f-d892-4cc5-91e9-e3f6c78d8960.jpg?v=1794746298",
+     "d": "Iceberg lettuce, tuna, cherry tomatoes, cucumber, tri-colour peppers, black olives and lemon dressing.",
+     "dAr": "خس آيسبرغ، تونة، طماطم كرزية، خيار، فليفلة ملونة، زيتون أسود وصوص الليمون."
     }
    ]
   },
@@ -312,47 +304,47 @@
      "en": "Gerard's Cheeseburger",
      "ar": "جيرارد تشيز برغر",
      "p": 37,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_6ff93dde-6f2b-4b2c-92ab-45de16b60af0.jpg?v=1763583297",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/848022e4-6899-4370-8588-7bc86442a54e.jpg?v=1794744323",
+     "d": "Fresh beef patty with tomato, lettuce and pickles in a potato bun with Gerard sauce, served with specially spiced fries.",
+     "dAr": "قطعة برغر لحم فريش مع الطماطم والخس الطازج والمخلل بخبز البطاطا المميز مع صوص جيرارد، تقدم مع البطاطا المقلية بالبهار الخاص."
     },
     {
      "en": "Beef Burger",
      "ar": "بيف برغر",
      "p": 35,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/7207D956-45B8-43F7-A1F6-99958462BF03.jpg?v=1703755432",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/1760475b-43e3-4254-a760-bbd69ce4b249.jpg?v=1794744385",
+     "d": "Beef patty, burger sauce, lettuce, cheese, pickles, onion rings and tomato in a potato bun.",
+     "dAr": "قطعة لحم بقري، صوص البرغر، خس، جبنة، مخلل، حلقات بصل وطماطم بخبز البطاطا."
     },
     {
      "en": "Double Beef Burger with Eggs",
      "ar": "دوبل بيف برغر مع بيض",
      "p": 39,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/32F1ECC3-C421-43D4-842A-926C47EA90B7.jpg?v=1703618317",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/cdef0703-c082-49a9-a78e-c10e74da8131.jpg?v=1794744420",
+     "d": "Beef patties, burger sauce, lettuce, cheese, pickles, onion rings, eggs and tomato in a potato bun.",
+     "dAr": "قطع لحم بقري، صوص البرغر، خس، جبنة، مخلل، حلقات بصل، بيض وطماطم بخبز البطاطا."
     },
     {
      "en": "Mushroom Beef Burger",
      "ar": "مشروم بيف برغر",
      "p": 37,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9300.png?v=1763418537",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/ed0eb5db-dd1f-48ee-b702-d92baaa2e07d.jpg?v=1794744452",
+     "d": "Beef patty, burger sauce, lettuce, cheese, pickles, onion rings, mushrooms and tomato in a potato bun.",
+     "dAr": "قطعة لحم بقري، صوص البرغر، خس، جبنة، مخلل، حلقات بصل، مشروم وطماطم بخبز البطاطا."
     },
     {
      "en": "Crispy Chicken Burger",
      "ar": "كريسبي تشيكن برغر",
      "p": 35,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/0867FF08-F701-412A-9E7F-3750F0A34A1C.jpg?v=1703618560",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/07c20ae5-cf80-4ed9-a8b4-ca7d000e65e3.jpg?v=1794744497",
+     "d": "Crispy chicken, burger sauce, lettuce, coleslaw, cheese, pickles, onion rings and tomato in a potato bun.",
+     "dAr": "دجاج كريسبي، صوص البرغر، خس، كول سلو، جبنة، مخلل، حلقات بصل وطماطم بخبز البطاطا."
     },
     {
      "en": "Grilled Chicken Burger with Special Sauce and Fries",
      "ar": "جريل تشيكن برغر بالصوص الخاص مع بطاطا مقلية",
      "p": 35,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/CEEC0CD7-C6B6-44F8-AAE6-9F2721F9F2EC.jpg?v=1703618614",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/a1cc4783-9179-4a3b-a216-a5f7b4dcb154.jpg?v=1794744533",
      "d": "",
      "dAr": ""
     },
@@ -360,31 +352,31 @@
      "en": "Pizza Beef Burger",
      "ar": "بيتزا بيف برغر",
      "p": 37,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/8A59CFDD-D59D-48C3-936A-75C4872583FC.jpg?v=1703618358",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/f0a800ab-3db2-4f01-ab68-2e2bf604361e.jpg?v=1794744561",
+     "d": "Beef patty, burger sauce, lettuce, cheese, pickles, onion rings, mozzarella, cherry tomatoes and fresh tomato in a potato bun.",
+     "dAr": "قطعة لحم بقري، صوص البرغر، خس، جبنة، مخلل، حلقات بصل، جبنة موزاريلا، طماطم كرزية وطماطم طازجة بخبز البطاطا."
     },
     {
      "en": "Grilled Chicken",
      "ar": "دجاج مشوي",
      "p": 35,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/67A21C33-43D0-4882-9CA6-31AAF364A2E3.jpg?v=1703618397",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/01763a1f-a140-45eb-99fd-d8c73f14c94b.jpg?v=1794744596",
+     "d": "Grilled chicken, baguette, mayonnaise, lettuce, tomato and cheese.",
+     "dAr": "دجاج مشوي، خبز باغيت، مايونيز، خس، طماطم وجبنة."
     },
     {
      "en": "Crazy Chicken Crispy",
      "ar": "كريزي تشيكن كريسبي",
      "p": 39,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_c9d773f6-d9b0-457a-a1e0-94eb814f4e61.jpg?v=1763419452",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/633f609c-8223-4842-8ef7-a0a1f46f42c4.jpg?v=1794744652",
+     "d": "Crispy chicken in crunchy bread with cheddar and mozzarella, served with fries and special sauces.",
+     "dAr": "قطع من الدجاج الكريسبي مغلفة بخبز مقرمش من الداخل والخارج مع جبنة الشيدر والموزاريلا، تقدم مع البطاطا المقلية والصوصات الخاصة."
     },
     {
      "en": "Chicken Zinger Wrap",
      "ar": "راب دجاج زنجر",
      "p": 36,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9371.jpg?v=1763583245",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/d5aa4714-1a51-4922-aa8c-ded3486223eb.jpg?v=1794744701",
      "d": "",
      "dAr": ""
     },
@@ -392,7 +384,7 @@
      "en": "Grilled Chicken Breast, Gerard's Special Marinade",
      "ar": "قطع صدور دجاج مشوية ومتبلة على طريقة جيرارد الخاصة",
      "p": 38,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9303.jpg?v=1763420401",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/69646a43-feab-4e0f-9fc0-903f922621e7.jpg?v=1794744755",
      "d": "",
      "dAr": ""
     },
@@ -400,7 +392,7 @@
      "en": "Chicken Fajita Sandwich",
      "ar": "ساندويش دجاج فاهيتا",
      "p": 35,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/E4B46115-24D4-4834-A859-50E00C385C34.jpg?v=1697554165",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/0379a1a7-1052-46a0-ad79-67fdf990ef2a.jpg?v=1794744784",
      "d": "",
      "dAr": ""
     },
@@ -408,23 +400,23 @@
      "en": "Cheese Sandwich",
      "ar": "ساندويش جبنة",
      "p": 30,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/3_23.jpg?v=1697556281",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/ad180411-8083-4215-8ca8-73d5e154f22b.jpg?v=1794744815",
+     "d": "Baguette, lettuce, tomato, cucumber, cheddar slice and mayonnaise.",
+     "dAr": "خبز باغيت، خس، طماطم، خيار، شريحة جبنة شيدر ومايونيز."
     },
     {
      "en": "Club Sandwich",
      "ar": "كلوب ساندويش",
      "p": 36,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/D936C1F6-327D-472E-88C3-8FC6D6A26CD7.jpg?v=1702648399",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/0ac42a16-3890-4af8-846b-ea6420422a95.jpg?v=1794744843",
+     "d": "Toasted bread, chicken mayonnaise, cheese, lettuce, tomato, turkey sausage and egg.",
+     "dAr": "خبز محمص، دجاج بالمايونيز، جبنة، خس، طماطم، نقانق ديك رومي وبيض."
     },
     {
      "en": "Chicken Zinger 5 Pieces with Potato",
      "ar": "دجاج زنجر مقرمش 5 قطع مع بطاطا",
      "p": 29,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9392.jpg?v=1763720262",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/033449e6-1a44-4329-aca1-45d4d2a7759e.jpg?v=1794744870",
      "d": "",
      "dAr": ""
     },
@@ -432,7 +424,7 @@
      "en": "Cordon Bleu with Vegetables",
      "ar": "كوردون بلو مع خضار",
      "p": 39,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/3368014B-6619-4154-BAB1-6543C864A856.jpg?v=1704296968",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/fa570357-8488-48ad-9aaa-e983c82bf4f0.jpg?v=1796746691",
      "d": "",
      "dAr": ""
     },
@@ -440,7 +432,7 @@
      "en": "Potato Plate",
      "ar": "صحن بطاطا",
      "p": 17,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_64e2364d-4410-468c-b679-6469af6e369c.jpg?v=1763583038",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/85be75fc-1a5b-433f-9370-0d695cb0dc3a.jpg?v=1794744996",
      "d": "",
      "dAr": ""
     },
@@ -448,7 +440,7 @@
      "en": "Fries with Crispy Chicken, Cheese and Dynamite Sauce",
      "ar": "بطاطا مقلية مع دجاج كريسبي وجبنة وصلصة الديناميت",
      "p": 35,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_b5760803-1ba8-4827-8d3c-8fb362f7302f.jpg?v=1763582601",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/e9489855-26a3-4ce1-9e07-f0146543f273.jpg?v=1794745028",
      "d": "",
      "dAr": ""
     },
@@ -456,7 +448,7 @@
      "en": "Potatoes with Cheetos and Cheese",
      "ar": "بطاطا مع جبنة وشيتوس",
      "p": 25,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_9b36e773-62ec-4d43-9f68-6c348b6c2ac2.jpg?v=1763582394",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/37ba7f18-793a-45bb-bd40-b5ecf3151638.jpg?v=1794745055",
      "d": "",
      "dAr": ""
     },
@@ -464,41 +456,65 @@
      "en": "Potatoes with Special Cheese",
      "ar": "بطاطا مع الجبنة الخاصة",
      "p": 24,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_419a4cb6-262a-48f8-b1ef-c7af5671b2bd.jpg?v=1763582549",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/4dac85ce-a120-45cb-bdb2-f97135c1b558.jpg?v=1794745092",
+     "d": "Fries with mozzarella and turkey. Optional: melted cheddar.",
+     "dAr": "بطاطا مقلية مع جبنة موزاريلا وديك رومي. إضافة اختيارية: جبنة شيدر ذائبة."
     },
     {
      "en": "Dynamite Shrimp",
      "ar": "دينامايت شريمب",
      "p": 38,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/B3EF870A-EFC3-45C0-BFB0-04C2379A891A.jpg?v=1703618505",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/503701d3-a273-4e1d-a665-f0c2be5eef39.jpg?v=1794745155",
+     "d": "Crispy shrimp with dynamite sauce, baguette, lettuce, mayonnaise, tomato and cheese.",
+     "dAr": "روبيان مقرمش مع صوص الديناميت، خبز باغيت، خس، مايونيز، طماطم وجبنة."
     },
     {
      "en": "Grilled Shrimp",
      "ar": "جريل شريمب",
      "p": 35,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/grilledshrimp35.jpg?v=1697297685",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/11e4812a-676a-4d91-8b65-ca6c376d48b7.jpg?v=1794745208",
+     "d": "Grilled shrimp, baguette, mayonnaise, lettuce, tomato and cheese.",
+     "dAr": "روبيان مشوي، خبز باغيت، مايونيز، خس، طماطم وجبنة."
+    },
+    {
+     "en": "Halloumi Zaatar Wrap",
+     "ar": "راب حلوم وزعتر",
+     "p": 30,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/17121504-5857-44e8-ac36-f73f52c0f9ef.jpg?v=1794745295",
+     "d": "Halloumi, zaatar, tortilla, mayonnaise, lettuce, tomato and cheese.",
+     "dAr": "حلوم، زعتر، خبز تورتيلا، مايونيز، خس، طماطم وجبنة."
+    },
+    {
+     "en": "Sliced Cheese with Tomato, Served with Fries",
+     "ar": "سليس تشيز مع طماطم يقدم مع بطاطا مقلية",
+     "p": 28,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/5dba95a2-3f5c-48bd-bc46-899342179441_fb11ff95-5480-45b7-9fc1-9c6ef3fc4640.jpg?v=1794745391",
+     "d": "Toasted bread, mayonnaise, lettuce, tomato and cheese, served with fries.",
+     "dAr": "خبز محمص، مايونيز، خس، طماطم وجبنة، يقدم مع البطاطا المقلية."
     },
     {
      "en": "Turkey and Cheese Sandwich",
      "ar": "ساندويش تركي وجبنة",
      "p": 30,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/3_22.jpg?v=1697556151",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/afcf3e80-05a6-4153-abdf-1eaf058dc3be.jpg?v=1794745444",
+     "d": "Baguette, iceberg lettuce, mayonnaise, turkey, cheese and tomato. Optional: egg.",
+     "dAr": "خبز باغيت، خس آيسبرغ، مايونيز، ديك رومي، جبنة وطماطم. إضافة اختيارية: بيض."
     },
     {
      "en": "Onion Rings",
      "ar": "حلقات البصل",
      "p": 21,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/1.jpg?v=1697548569",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/07e91fe2-33ca-416f-9c4b-0ac80931c61d.jpg?v=1794745567",
      "d": "",
      "dAr": ""
+    },
+    {
+     "en": "Grilled Halloumi with Fresh Greens",
+     "ar": "حلوم مشوي مع الخضرة الطازجة",
+     "p": 28,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/dcfb70f7-6358-4caa-933b-8f036dc2c7b5.jpg?v=1794745711",
+     "d": "Grilled halloumi with fresh rocca leaves and tomatoes.",
+     "dAr": "قطع الحلوم المشوي مع أوراق الجرجير الطازجة والبندورة."
     }
    ]
   },
@@ -512,15 +528,7 @@
      "en": "Pasta Pink Sauce",
      "ar": "باستا بالصوص الوردي",
      "p": 38,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/7AF9934B-CDC3-4624-A28B-AB2AA1CECB0D.jpg?v=1733249335",
-     "d": "",
-     "dAr": ""
-    },
-    {
-     "en": "Bolognese",
-     "ar": "بولونيز",
-     "p": 38,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/842355B1-7F6E-4A18-9AD7-AA0061920485.jpg?v=1703618769",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/3ae7551d-04a3-4d64-932f-a7485064b459.jpg?v=1794942831",
      "d": "",
      "dAr": ""
     },
@@ -528,103 +536,111 @@
      "en": "Pesto Pasta",
      "ar": "باستا بيستو",
      "p": 49,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/390F3C46-24B4-49E6-87FC-CEA7553975AD.jpg?v=1763583529",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/ca02d838-3975-4024-91d2-1cc92b3bcb60.jpg?v=1794942873",
+     "d": "Pesto pasta with chicken.",
+     "dAr": "باستا بيستو مع الدجاج."
     },
     {
      "en": "Penne Alfredo",
      "ar": "بيني ألفريدو",
      "p": 38,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/pennealfredo38_d937bbd9-d26e-4e35-a098-459d730edaab.jpg?v=1763583553",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/3a404ebb-c8a9-4525-8bd2-d1562b1bae6d.jpg?v=1794942907",
+     "d": "Gerard's creamy Alfredo white sauce, penne, chicken, mushrooms and Parmesan.",
+     "dAr": "صوص ألفريدو الأبيض الكريمي من جيرارد، باستا بيني، دجاج، مشروم وجبنة بارميزان."
     },
     {
      "en": "Penne Alfredo Shrimp",
      "ar": "بيني ألفريدو شريمب",
      "p": 40,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/pennealfredoshrimp38.jpg?v=1697297847",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/489ab678-1930-4bcb-9b3b-8d122ea9321c.jpg?v=1794942966",
+     "d": "Gerard's creamy Alfredo sauce, penne, mushrooms and shrimp.",
+     "dAr": "صوص ألفريدو الكريمي من جيرارد، باستا بيني، مشروم وروبيان."
     },
     {
      "en": "Penne Arrabbiata",
      "ar": "بيني أرابياتا",
      "p": 33,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/8_1.jpg?v=1697450415",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/f6dd03e5-3115-4f40-86dd-442b8f8e0026.jpg?v=1794942996",
+     "d": "Gerard's arrabbiata sauce with penne. Optional: cherry tomatoes, chicken.",
+     "dAr": "صوص أرابياتا من جيرارد مع باستا بيني. إضافات اختيارية: طماطم كرزية، دجاج."
     },
     {
      "en": "Pizza Margherita, Napoli Style",
      "ar": "بيتزا مارجريتا نابولي",
      "p": 34,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/97F621A3-8696-4DB3-8C87-E0FD70911F5E.jpg?v=1703618812",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/2aff61b3-e103-49a0-951d-1916c7f834bd.jpg?v=1794943055",
+     "d": "Gerard's tomato sauce, mozzarella and cherry tomatoes.",
+     "dAr": "صوص بيتزا الطماطم من جيرارد، جبنة موزاريلا وطماطم كرزية."
     },
     {
      "en": "Pizza Pepperoni, Napoli Style",
      "ar": "بيتزا بيبروني نابولي",
      "p": 39,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/6D69F285-39AA-47B8-A66E-C30217BCEA0E.jpg?v=1703618850",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/b3358a8f-9e3f-4321-a039-5083ac34f61d.jpg?v=1795375178",
+     "d": "Gerard's tomato sauce, pepperoni, black olives and mozzarella.",
+     "dAr": "صوص بيتزا الطماطم من جيرارد، بيبروني، زيتون أسود وجبنة موزاريلا."
     },
     {
      "en": "Pizza Vegetables",
      "ar": "بيتزا خضار",
      "p": 36,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9397.jpg?v=1763584650",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/5eee2869-8255-42cf-8360-f0787d8a34d8.jpg?v=1795375203",
+     "d": "Gerard's tomato sauce, tri-colour peppers, mushrooms, broccoli and mozzarella. Optional: black olives, cherry tomatoes, onion.",
+     "dAr": "صوص بيتزا الطماطم من جيرارد، فليفلة ملونة، مشروم، بروكلي وجبنة موزاريلا. إضافات اختيارية: زيتون أسود، طماطم كرزية، بصل."
     },
     {
      "en": "Pizza Chicken",
      "ar": "بيتزا دجاج",
      "p": 38,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9396.jpg?v=1763584518",
-     "d": "",
-     "dAr": ""
-    },
-    {
-     "en": "Sausage Pizza",
-     "ar": "بيتزا سجق",
-     "p": 38,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/49FF8DF8-BE5A-46F0-9F90-AEB22AE5EC32.jpg?v=1700337709",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/239bce74-9edf-45b7-a937-1e3872a94c35.jpg?v=1794943221",
+     "d": "Gerard's tomato sauce, mozzarella and chicken.",
+     "dAr": "صوص بيتزا الطماطم من جيرارد، جبنة موزاريلا ودجاج."
     },
     {
      "en": "Pizza Tuna",
      "ar": "بيتزا تونة",
      "p": 39,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/download_1.jpg?v=1763583634",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/887f946a-e988-49fc-8f26-d908287760e9.jpg?v=1794943257",
+     "d": "Gerard's tomato sauce, mozzarella, tuna and black olives.",
+     "dAr": "صوص بيتزا الطماطم من جيرارد، جبنة موزاريلا، تونة وزيتون أسود."
     },
     {
      "en": "Pizza Shrimp",
      "ar": "بيتزا شريمب",
      "p": 41,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/download_2.jpg?v=1697457217",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/0b58ab70-e3c5-4864-8b63-41bfd07b2fc8.jpg?v=1795375236",
+     "d": "Gerard's tomato sauce, shrimp and mozzarella.",
+     "dAr": "صوص بيتزا الطماطم من جيرارد، روبيان وجبنة موزاريلا."
     },
     {
      "en": "Mushroom Soup",
      "ar": "شوربة مشروم",
      "p": 28,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/84917724-82C6-4C22-9DE8-CD244CD46610.jpg?v=1702544773",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/f16f76b1-f810-470d-8acf-4216793b2e6e.jpg?v=1794943295",
+     "d": "Onion, garlic, mushrooms, cream and Parmesan, served with toasted bread.",
+     "dAr": "بصل، ثوم، مشروم، كريمة وجبنة بارميزان، تقدم مع خبز محمص."
     },
     {
      "en": "Dynamite Shrimp Dish, 8 Pieces",
      "ar": "صحن دينامايت شريمب 8 قطع",
      "p": 35,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/9C30DBB5-110A-479C-B5C9-CD7EC958319F.jpg?v=1703618732",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/e34f2af3-8fc9-4afb-bab1-196abaf985c8.jpg?v=1794943321",
+     "d": "Crispy shrimp with Gerard's dynamite sauce and lemon.",
+     "dAr": "روبيان مقرمش مع صوص الديناميت من جيرارد وليمون."
+    }
+   ]
+  },
+  {
+   "slug": "kids-meals",
+   "icon": "burger",
+   "en": "Kids Meals",
+   "ar": "وجبات الأطفال",
+   "items": [
+    {
+     "en": "Chicken Nuggets",
+     "ar": "تشيكن ناجتس",
+     "p": 18,
+     "img": "",
      "d": "",
      "dAr": ""
     }
@@ -640,7 +656,7 @@
      "en": "Dolce Tiramisu Cake",
      "ar": "دولتشي تيراميسو كيك",
      "p": 29,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/C7CE88F4-51A8-4605-8E27-C01494EEF811.jpg?v=1760619623",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/1f7f6aab-1265-4488-afd1-693df0c6c779.jpg?v=1794729174",
      "d": "",
      "dAr": ""
     },
@@ -648,7 +664,7 @@
      "en": "Tiramisu Cake",
      "ar": "تيراميسو كيك",
      "p": 24,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/76F9532F-D851-47F7-847F-A9853E0CE9E3.jpg?v=1726484953",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/341ae4d1-c564-45d2-8008-9f937c4ed9f4.jpg?v=1794729234",
      "d": "",
      "dAr": ""
     },
@@ -656,7 +672,7 @@
      "en": "Cookies with Ice Cream",
      "ar": "كوكيز مع آيس كريم",
      "p": 28,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_cc71e107-3052-4747-b985-965fb076f4ba.jpg?v=1763479032",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/2c429511-976b-41cd-bee7-03b15f2c88fb.jpg?v=1794729285",
      "d": "",
      "dAr": ""
     },
@@ -664,7 +680,7 @@
      "en": "Trilece, Turkish Milk Cake",
      "ar": "تريليتشا كيكة الحليب التركية",
      "p": 29,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_6490709b-b540-4e56-93eb-9fe443fa703a.jpg?v=1763479459",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/3a179a64-fdd5-462a-b262-039c6cfd430d.jpg?v=1794729340",
      "d": "",
      "dAr": ""
     },
@@ -672,7 +688,7 @@
      "en": "Pistachio Milk Cake",
      "ar": "بيستاشيو ميلك كيك",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/2_9.jpg?v=1697549809",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/6353F64C-1555-436C-9D7C-7BF0252EE491.webp?v=1794765952",
      "d": "",
      "dAr": ""
     },
@@ -680,7 +696,7 @@
      "en": "Saffron Milk Cake",
      "ar": "زعفران ميلك كيك",
      "p": 29,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_e98144be-3d6d-4a50-ac39-e35f1df537f0.jpg?v=1763479337",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/be06344b-10ef-4fed-bb7a-05308eff5acb.jpg?v=1794729428",
      "d": "",
      "dAr": ""
     },
@@ -688,7 +704,7 @@
      "en": "Chocolate Brownie with Walnuts",
      "ar": "براوني شوكولاتة مع الجوز",
      "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_f889ffc9-d3b9-41a7-87c6-c88c64d171b2.jpg?v=1763479375",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/33a30f6c-b887-46ed-8be2-98cfa888fe05.jpg?v=1794729553",
      "d": "",
      "dAr": ""
     },
@@ -696,7 +712,7 @@
      "en": "London Cake",
      "ar": "لندن كيك",
      "p": 28,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-2854.jpg?v=1788279775",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/7ae54a9e-7b0d-41a5-b1eb-6dc43d9310db.jpg?v=1794729601",
      "d": "",
      "dAr": ""
     },
@@ -704,15 +720,7 @@
      "en": "Matilda Cake",
      "ar": "ماتيلدا كيك",
      "p": 28,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-0602.webp?v=1772563282",
-     "d": "",
-     "dAr": ""
-    },
-    {
-     "en": "Peanut Butter Cake",
-     "ar": "كيك زبدة الفول السوداني",
-     "p": 24,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-2756.png?v=1787592299",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/da37e5ce-70a0-4c50-9ccf-86a52ed0a6ac.jpg?v=1794729642",
      "d": "",
      "dAr": ""
     },
@@ -720,7 +728,7 @@
      "en": "Strawberry Sponge Cake",
      "ar": "كيك اسفنجي بالفراولة",
      "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-2755.png?v=1787591810",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/38b3d5a9-44ff-48aa-9ba7-5d54e9361680.jpg?v=1794729770",
      "d": "",
      "dAr": ""
     },
@@ -728,15 +736,7 @@
      "en": "Lotus Biscoff Cake",
      "ar": "لوتس بيسكوف كيك",
      "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9343.jpg?v=1763482624",
-     "d": "",
-     "dAr": ""
-    },
-    {
-     "en": "Raffaello Cake",
-     "ar": "رافاييلو كيك",
-     "p": 22,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_91e18489-ad94-4bb5-b792-b3a091f026f2.jpg?v=1763487872",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/4c2d85af-e81c-4881-a950-3dd2c27402ab.jpg?v=1794729811",
      "d": "",
      "dAr": ""
     },
@@ -744,7 +744,7 @@
      "en": "Ice Cream with Croissant and Belgian Pistachio Chocolate Sauce",
      "ar": "آيس كريم مع كرواسان وصوص الشوكولاتة البلجيكية بالفستق",
      "p": 25,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9359.jpg?v=1763484280",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/b2e6f3c7-ae67-47b5-a3ac-23c0e267cab6.jpg?v=1794729860",
      "d": "",
      "dAr": ""
     },
@@ -752,7 +752,7 @@
      "en": "Molten Cake",
      "ar": "مولتن كيك",
      "p": 29,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9333.jpg?v=1763480316",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/0884f5fa-17b8-4238-b992-ebd3fba69703.jpg?v=1794729895",
      "d": "",
      "dAr": ""
     },
@@ -760,31 +760,15 @@
      "en": "Gerard Signature Cake, Nutella, Pistachio, Ferrero Rocher, Lotus",
      "ar": "جيرارد سيجنيتشر كيك، نوتيلا، بيستاشيو، فيريرو روشيه، لوتس",
      "p": 29,
-     "img": "",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/19793c57-d597-4bff-bbf1-7fa8973ce520.jpg?v=1794729942",
+     "d": "Milk-soaked cake topped with a layer of creamy qishta, finished with the sauce of your choice or fruit.",
+     "dAr": "كيك مغطّس بالحليب تعلوه طبقة من القشطة الكريمية، مغطّى بصوص من اختيارك أو بالفواكه."
     },
     {
      "en": "Crème Caramel",
      "ar": "كريم كراميل",
      "p": 16,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_cfe923fd-b3f3-431a-980a-c7a8b0c36954.jpg?v=1763479190",
-     "d": "",
-     "dAr": ""
-    },
-    {
-     "en": "Lazy Cake Roll",
-     "ar": "ليزي كيك رول",
-     "p": 24,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_f0b498ec-1bc7-47a0-b6d2-55e91c64b8bd.jpg?v=1763479148",
-     "d": "",
-     "dAr": ""
-    },
-    {
-     "en": "Pistachio Layer Cake",
-     "ar": "كيك طبقات الفستق",
-     "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/9DBB5253-DEA8-4945-A48A-5F3E798BCE2A.webp?v=1738401644",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/ff9795c5-130b-48c3-b1ad-df4175fed6e3.jpg?v=1794729973",
      "d": "",
      "dAr": ""
     },
@@ -793,6 +777,30 @@
      "ar": "كرة الشوكولاتة",
      "p": 7,
      "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_b9b8ddde-f7c6-4c62-a475-2797b034db8b.jpg?v=1763478842",
+     "d": "",
+     "dAr": ""
+    },
+    {
+     "en": "Turkish Strawberry Trileçe Cake",
+     "ar": "تريليتشا الفراولة التركية",
+     "p": 29,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/c98fb6f4-1575-439c-9ff3-c29590e4636b.jpg?v=1794730099",
+     "d": "",
+     "dAr": ""
+    },
+    {
+     "en": "Mousse Cake",
+     "ar": "كيك موس",
+     "p": 28,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/fd8721bf-6e62-4e80-b0c9-7cfccb118384.jpg?v=1794682393",
+     "d": "",
+     "dAr": ""
+    },
+    {
+     "en": "Tiramisu Frappe",
+     "ar": "فرابيه تيراميسو",
+     "p": 34,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/8570ea46-cb80-4c07-9a2c-8b49e251121e.jpg?v=1796748034",
      "d": "",
      "dAr": ""
     }
@@ -808,71 +816,63 @@
      "en": "San Sebastian Cheesecake",
      "ar": "سان سباستيان تشيز كيك",
      "p": 29,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_4c450f07-17b9-4af1-a876-a5bd1772c10b.jpg?v=1763482488",
-     "d": "",
-     "dAr": ""
-    },
-    {
-     "en": "Dolce Cheesecake",
-     "ar": "دولتشي تشيز كيك",
-     "p": 25,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/7A187857-5FBD-4D55-8827-7F10DFC9C70E.jpg?v=1769796124",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/418efd87-a0fd-44f4-a870-b7387e4b94f8.jpg?v=1794737528",
      "d": "",
      "dAr": ""
     },
     {
      "en": "Strawberry Cheesecake",
      "ar": "تشيز كيك فراولة",
-     "p": 22,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9361.jpg?v=1763487132",
+     "p": 25,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/95932aeb-87d9-4447-907e-b635cd8e3cca_92ddedd7-6bca-4143-bfe2-a96b5b2cbaa8.jpg?v=1794737579",
      "d": "",
      "dAr": ""
     },
     {
      "en": "Blueberry Cheesecake",
      "ar": "تشيز كيك بلوبيري",
-     "p": 22,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9365.jpg?v=1763487170",
+     "p": 25,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/293075e8-b8a6-42be-b1b9-3cc4c4d375a8.jpg?v=1794737615",
      "d": "",
      "dAr": ""
     },
     {
      "en": "Roseberry Cheesecake",
      "ar": "تشيز كيك روزبيري",
-     "p": 22,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/98BAB855-9482-4FCD-A522-D69B676391BB.jpg?v=1741545210",
+     "p": 25,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/57035c25-2d24-4e8d-97bb-3fa1d004e3f4.jpg?v=1794737651",
      "d": "",
      "dAr": ""
     },
     {
      "en": "Oreo Cheesecake",
      "ar": "تشيز كيك أوريو",
-     "p": 22,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/43B0B88B-D65F-4036-98BE-1F35890657E7.jpg?v=1726484756",
+     "p": 25,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/ae8c51e6-ed22-4e5e-aecc-e8906b94d592.jpg?v=1794737694",
      "d": "",
      "dAr": ""
     },
     {
      "en": "Pistachio Cheesecake",
      "ar": "تشيز كيك فستق",
-     "p": 24,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/25397C08-EC22-4BA1-9B90-42F9481786B3.jpg?v=1726484732",
+     "p": 26,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/a89c5529-76f8-443d-a22f-8ba719050582.jpg?v=1794737756",
      "d": "",
      "dAr": ""
     },
     {
      "en": "Kinder Cheesecake",
      "ar": "تشيز كيك كيندر",
-     "p": 22,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/4904CE4A-4B2B-4193-A525-54A62F78C174.jpg?v=1726484706",
+     "p": 25,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/12f893ed-33e1-416e-8f6c-d70523b39501.jpg?v=1794737796",
      "d": "",
      "dAr": ""
     },
     {
      "en": "Lotus Cheesecake",
      "ar": "تشيز كيك لوتس",
-     "p": 22,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/6FEF0C44-BA0E-4728-A4F3-B1BBDD83BA9F.jpg?v=1701119812",
+     "p": 25,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/16c03506-e1e6-4bf0-a5a7-133606f970b6.jpg?v=1794737863",
      "d": "",
      "dAr": ""
     }
@@ -885,10 +885,34 @@
    "ar": "الكوكيز",
    "items": [
     {
+     "en": "Lotus Cookies",
+     "ar": "كوكيز لوتس",
+     "p": 9,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/9D469CC1-6EA3-4A70-B50B-68E63A5397BB.png?v=1790525397",
+     "d": "",
+     "dAr": ""
+    },
+    {
+     "en": "Chocolate Cookies",
+     "ar": "كوكيز شوكولاتة",
+     "p": 9,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/2680ED75-C539-4462-8CC1-E91FA7CDD009.png?v=1790525397",
+     "d": "",
+     "dAr": ""
+    },
+    {
+     "en": "Kinder Cookies",
+     "ar": "كوكيز كيندر",
+     "p": 9,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/B30FF811-8819-45A8-9E77-CCA1A6A4882D.png?v=1790525397",
+     "d": "",
+     "dAr": ""
+    },
+    {
      "en": "Cookies with Ice Cream",
      "ar": "كوكيز مع آيس كريم",
      "p": 28,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_cc71e107-3052-4747-b985-965fb076f4ba.jpg?v=1763479032",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/2c429511-976b-41cd-bee7-03b15f2c88fb.jpg?v=1794729285",
      "d": "",
      "dAr": ""
     }
@@ -904,7 +928,7 @@
      "en": "Fettuccine Crepe",
      "ar": "كريب فيتوتشيني",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/E60BF665-138F-4F8F-84D7-641344B72746.jpg?v=1729703375",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/bef69c65-59b3-41db-abbe-5ce28d199610_1b22e9c7-00ae-4fe3-a6c0-cb06aec97162.jpg?v=1794939363",
      "d": "",
      "dAr": ""
     },
@@ -912,15 +936,15 @@
      "en": "Dubai Kunafa Crepe",
      "ar": "كريب كنافة دبي",
      "p": 29,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/ABA9424B-17F0-499A-8430-6D359D900ADD.jpg?v=1724502762",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/24ec2304-c390-4cc3-8829-022acfccb246.jpg?v=1794939412",
+     "d": "Crepe filled with toasted kunafa mixed with pistachio sauce.",
+     "dAr": "كنافة محمصة ممزوجة مع صوص الفستق الحلبي، محشوة بعجينة الكريب."
     },
     {
      "en": "Pancake, Nutella, Lotus, Kinder or Pistachio",
      "ar": "بان كيك، نوتيلا، لوتس، كيندر أو بيستاشيو",
      "p": 24,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/C5811C93-D684-4F7A-A8C4-F589E289D812.jpg?v=1701797107",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/15182b8e-2656-4cf6-b35d-614a55db16e2.jpg?v=1794939460",
      "d": "",
      "dAr": ""
     },
@@ -928,7 +952,7 @@
      "en": "Mini Pancake, Nutella, Lotus, Kinder or Pistachio",
      "ar": "ميني بان كيك، نوتيلا، لوتس، كيندر أو بيستاشيو",
      "p": 19,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/pancakenutella17.jpg?v=1697180599",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/782e0588-d95c-4a6c-b63f-1618ea94f966.jpg?v=1794939497",
      "d": "",
      "dAr": ""
     },
@@ -936,7 +960,7 @@
      "en": "Crepe, Nutella, Kinder, Lotus or Pistachio",
      "ar": "كريب، نوتيلا، كيندر، لوتس أو بيستاشيو",
      "p": 25,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9370.jpg?v=1763489527",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/d9ea55f6-599d-4796-8bef-67602703eea9.jpg?v=1794939531",
      "d": "",
      "dAr": ""
     },
@@ -944,7 +968,7 @@
      "en": "Nutella Crepe with Strawberry and Banana",
      "ar": "كريب نوتيلا مع فراولة وموز",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9366.jpg?v=1763487443",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/9a635ca2-31f8-42ba-b38b-be5bdb9d2613.jpg?v=1794939561",
      "d": "",
      "dAr": ""
     },
@@ -952,7 +976,7 @@
      "en": "Nutella Ice Cream Crepe",
      "ar": "كريب نوتيلا آيس كريم",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/crepenutellaicecream27.jpg?v=1697181406",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/93151c2d-a9fb-4b8c-9fcb-a0beeab83d64.jpg?v=1794939595",
      "d": "",
      "dAr": ""
     },
@@ -960,7 +984,7 @@
      "en": "Waffle, Nutella, Lotus, Kinder or Pistachio",
      "ar": "وافل، نوتيلا، لوتس، كيندر أو بيستاشيو",
      "p": 25,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9367.jpg?v=1763487476",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/acb6fc28-7570-4de8-b50f-40a5abfffeea.jpg?v=1794939629",
      "d": "",
      "dAr": ""
     },
@@ -968,7 +992,7 @@
      "en": "Cheese and Honey Crepe",
      "ar": "كريب جبنة وعسل",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_37e4350d-ba05-49b7-8b53-6629fa8df3c9.jpg?v=1702651695",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/79c70590-4851-4fc4-99cb-22b0ac7a9272.jpg?v=1794939662",
      "d": "",
      "dAr": ""
     },
@@ -976,9 +1000,9 @@
      "en": "Tamari Kaak",
      "ar": "تماري كعك",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FF595335-D5F0-43ED-B5B8-40A88596D699.jpg?v=1781724270",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/9df8f016-b9c6-4ced-94e6-cd4a69b56dc3.jpg?v=1794939691",
+     "d": "Crepe with date molasses and premium tahini, filled with banana and toasted sesame.",
+     "dAr": "كريب مع دبس التمر والطحينة الفاخرة، محشو بقطع الموز والسمسم المحمص."
     }
    ]
   },
@@ -992,7 +1016,7 @@
      "en": "Kunafa with Cream",
      "ar": "كنافة بالقشطة",
      "p": 24,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/D65E0DDC-670C-4AE2-883C-EDA28DB28E7B.jpg?v=1726484287",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/35c0a145-5013-4cb2-82aa-71143e723541.jpg?v=1794939764",
      "d": "",
      "dAr": ""
     },
@@ -1000,7 +1024,7 @@
      "en": "Kunafa Cheese",
      "ar": "كنافة جبنة",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/7422FBD9-C327-4A43-92EB-79A08A84CA26.jpg?v=1726484265",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/8ca8ca2c-4180-4c76-a971-a80e3b927d6b.jpg?v=1794939808",
      "d": "",
      "dAr": ""
     },
@@ -1008,7 +1032,7 @@
      "en": "Kunafa Pistachio",
      "ar": "كنافة بيستاشيو",
      "p": 32,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9448.webp?v=1763721074",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/b408e2a0-1536-4682-8fde-d1546a535bd2.jpg?v=1794939904",
      "d": "",
      "dAr": ""
     },
@@ -1016,7 +1040,7 @@
      "en": "Kunafa Nutella",
      "ar": "كنافة نوتيلا",
      "p": 32,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9449.webp?v=1763721246",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/ec2aa43e-af66-4eba-a54d-9971e5190165.jpg?v=1794939937",
      "d": "",
      "dAr": ""
     },
@@ -1024,7 +1048,7 @@
      "en": "Kunafa Kinder",
      "ar": "كنافة كيندر",
      "p": 32,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/640DBBE0-6EB5-4CAD-8617-100228AF59CB.jpg?v=1726484246",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/7ea7c4df-e05e-40aa-b8a1-0592e54d3dda.jpg?v=1794939966",
      "d": "",
      "dAr": ""
     }
@@ -1040,7 +1064,7 @@
      "en": "Açaí with Peanut Butter and Granola",
      "ar": "أساي مع زبدة الفول السوداني والجرانولا",
      "p": 38,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/586203E6-92DF-4C62-A1A6-60BCCF60446D.jpg?v=1763585070",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/46b79b83-d393-406a-8406-4b80430a24ca.jpg?v=1794943602",
      "d": "",
      "dAr": ""
     },
@@ -1048,7 +1072,7 @@
      "en": "Açaí Fruits",
      "ar": "أساي بالفواكه",
      "p": 33,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FE5CB9B6-5F2D-4412-B9B7-11FEE6F3F536.jpg?v=1763584981",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/a16ef072-e237-4e13-ac9e-d2d9d4a37e17.jpg?v=1794943628",
      "d": "",
      "dAr": ""
     },
@@ -1056,7 +1080,7 @@
      "en": "Açaí Nutella",
      "ar": "أساي نوتيلا",
      "p": 36,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/D9B9882F-2524-4E91-A155-CFE0966A578A.jpg?v=1763584907",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/d5d96140-19c8-4485-a0a0-a95fba04ab5a.jpg?v=1794943652",
      "d": "",
      "dAr": ""
     },
@@ -1065,14 +1089,30 @@
      "ar": "آيس كريم كنافة بيستاشيو",
      "p": 20,
      "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/2370FC65-7D29-4E76-BAF7-E6FDEFD5D85B.jpg?v=1763585020",
-     "d": "",
-     "dAr": ""
+     "d": "Vanilla ice cream with kunafa, pistachio and Belgian chocolate.",
+     "dAr": "آيس كريم فانيلا مع الكنافة والبيستاشيو والشوكولاتة البلجيكية."
     },
     {
      "en": "Gelato Tiramisu",
      "ar": "جيلاتو تيراميسو",
      "p": 23,
      "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/C2EF86B5-98A8-4C16-9D89-C04790976EB7.jpg?v=1722526036",
+     "d": "",
+     "dAr": ""
+    },
+    {
+     "en": "Pistachio Ice Cream",
+     "ar": "آيس كريم فستق",
+     "p": 17,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/0c62a41f-4e28-4f43-b7b8-4a95a5c6523b.jpg?v=1794743480",
+     "d": "",
+     "dAr": ""
+    },
+    {
+     "en": "Lemon Ice Cream",
+     "ar": "آيس كريم ليمون",
+     "p": 17,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/0fcd657e-1b71-4ab0-977a-73cd82fd03cf.jpg?v=1794743506",
      "d": "",
      "dAr": ""
     },
@@ -1085,26 +1125,10 @@
      "dAr": ""
     },
     {
-     "en": "Pistachio Ice Cream",
-     "ar": "آيس كريم فستق",
-     "p": 17,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/Screenshot_20240529_180125_com.android.chrome_edit_159610603593644.jpg?v=1716991722",
-     "d": "",
-     "dAr": ""
-    },
-    {
-     "en": "Lemon Ice Cream",
-     "ar": "آيس كريم ليمون",
-     "p": 17,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/Screenshot_20240529_180020_com.android.chrome_edit_159636388289155.jpg?v=1763585252",
-     "d": "",
-     "dAr": ""
-    },
-    {
      "en": "Strawberry Ice Cream",
      "ar": "آيس كريم فراولة",
      "p": 17,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/1_3.jpg?v=1697548322",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/a250fddd-2947-4d09-b0f6-8f0d5e69ea2d.jpg?v=1794743536",
      "d": "",
      "dAr": ""
     },
@@ -1112,7 +1136,7 @@
      "en": "Chocolate Ice Cream",
      "ar": "آيس كريم شوكولاتة",
      "p": 17,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/1_6.jpg?v=1697548256",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/a7987e04-fb9b-4ad9-b856-f0f13928cf4f.jpg?v=1794743559",
      "d": "",
      "dAr": ""
     },
@@ -1120,7 +1144,7 @@
      "en": "Vanilla Ice Cream",
      "ar": "آيس كريم فانيليا",
      "p": 17,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/icecreamvanilla12.jpg?v=1697178380",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/63da1eef-4619-4be1-b2ac-6fc8590a1381.jpg?v=1794743582",
      "d": "",
      "dAr": ""
     },
@@ -1128,7 +1152,7 @@
      "en": "Mango Ice Cream",
      "ar": "آيس كريم مانجو",
      "p": 17,
-     "img": "",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/bf46f247-155d-4ce7-9f4e-15170cfb0be8.jpg?v=1794743606",
      "d": "",
      "dAr": ""
     },
@@ -1136,7 +1160,7 @@
      "en": "Nescafe Ice Cream",
      "ar": "آيس كريم نسكافيه",
      "p": 19,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_6ff2dd39-6f12-44f2-8559-f1a96f04d4ce.jpg?v=1764841379",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/d19937c9-1595-40f0-8991-3b860a2fa5d8.jpg?v=1794743635",
      "d": "",
      "dAr": ""
     },
@@ -1144,7 +1168,7 @@
      "en": "Passion Fruit Ice Cream",
      "ar": "آيس كريم باشن فروت",
      "p": 17,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_7d966d39-f171-430d-b6c6-187abb33f90e.jpg?v=1764841513",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/def8b58a-5e66-412c-a07f-c5899d8cec7f.jpg?v=1794743666",
      "d": "",
      "dAr": ""
     },
@@ -1152,7 +1176,7 @@
      "en": "Snickers Ice Cream",
      "ar": "آيس كريم سنيكرز",
      "p": 19,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_bd8cec68-1723-4584-9556-ef358d8256e3.jpg?v=1764841855",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/824c049e-8031-4637-bfbd-afbb2087b8d9.jpg?v=1794743689",
      "d": "",
      "dAr": ""
     },
@@ -1160,7 +1184,7 @@
      "en": "Croquant Ice Cream",
      "ar": "آيس كريم كروكان",
      "p": 19,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_72f6450d-7d23-40a6-9dae-7a90d6fcad01.jpg?v=1764841969",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/d26198f2-2a8c-4e09-b4d3-47071fd5b191.jpg?v=1794743716",
      "d": "",
      "dAr": ""
     },
@@ -1168,15 +1192,7 @@
      "en": "Oreo Ice Cream",
      "ar": "آيس كريم أوريو",
      "p": 19,
-     "img": "",
-     "d": "",
-     "dAr": ""
-    },
-    {
-     "en": "Roseberry Ice Cream",
-     "ar": "آيس كريم روزبيري",
-     "p": 17,
-     "img": "",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/fcf0ff74-a53e-473d-96e3-da9639c34453.jpg?v=1794743738",
      "d": "",
      "dAr": ""
     }
@@ -1232,7 +1248,7 @@
      "en": "Strawberry Milkshake",
      "ar": "ميلك شيك فراولة",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/A7F96A52-BBA5-4AB6-9A6B-CB94F029C2EB.jpg?v=1726483946",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/635d0f14-492a-46fe-bb71-7264ef09dac8.jpg?v=1795375285",
      "d": "",
      "dAr": ""
     },
@@ -1256,7 +1272,7 @@
      "en": "Vanilla Milkshake",
      "ar": "ميلك شيك فانيليا",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/2_6_fe1da4de-6b6f-4cf4-a7bd-401e1f91df35.jpg?v=1697550159",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/62fba099-2ec7-473c-943c-c8d1d1cd0701.jpg?v=1795375329",
      "d": "",
      "dAr": ""
     },
@@ -1264,7 +1280,7 @@
      "en": "Pistachio Milkshake",
      "ar": "ميلك شيك بيستاشيو",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/2_9.jpg?v=1697549809",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/b885648a-f84d-4f5e-865c-6d4dcd031e96.jpg?v=1795375347",
      "d": "",
      "dAr": ""
     },
@@ -1272,7 +1288,7 @@
      "en": "Chocolate Milkshake",
      "ar": "ميلك شيك شوكولاتة",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/2_1_1067d3bc-8dc3-4260-b4a2-0688882552a6.jpg?v=1697613289",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/68e8eade-6486-4c0b-add0-20b121eb8dde.jpg?v=1795375369",
      "d": "",
      "dAr": ""
     },
@@ -1288,7 +1304,7 @@
      "en": "Caramel Milkshake",
      "ar": "ميلك شيك كراميل",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/milkshakecarame27l.jpg?v=1697181054",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/f4b82273-4f97-429a-be28-19e08d6a3fec.jpg?v=1795375395",
      "d": "",
      "dAr": ""
     },
@@ -1309,6 +1325,14 @@
    "ar": "السموذي",
    "items": [
     {
+     "en": "Acqua Panna Water 500ml",
+     "ar": "مياه أكوا بانا 500 مل",
+     "p": 8,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/bab9f3b4-55ed-4303-806b-a593591226b5.jpg?v=1794744235",
+     "d": "",
+     "dAr": ""
+    },
+    {
      "en": "Peach Smoothie",
      "ar": "سموذي خوخ",
      "p": 27,
@@ -1321,14 +1345,6 @@
      "ar": "سموذي فراولة",
      "p": 27,
      "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/3B8FA800-D3EC-4DB8-A792-9E2EE7545F08.jpg?v=1697553454",
-     "d": "",
-     "dAr": ""
-    },
-    {
-     "en": "Acqua Panna Water 500ml",
-     "ar": "مياه أكوا بانا 500 مل",
-     "p": 8,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/7EC62E30-42AD-4184-8CE5-833059864247.webp?v=1763585726",
      "d": "",
      "dAr": ""
     }
@@ -1344,7 +1360,7 @@
      "en": "Passion Fruit Mojito",
      "ar": "موهيتو باشن فروت",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9401.jpg?v=1763721640",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/ebe9c43d-48b3-42f8-8a1e-66d0f24bdaab.jpg?v=1794943404",
      "d": "",
      "dAr": ""
     },
@@ -1352,7 +1368,7 @@
      "en": "Lemon and Mint Mojito",
      "ar": "موهيتو ليمون ونعناع",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9400.jpg?v=1763721728",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/3a643a90-4ee0-45f3-94fb-854a0ff92d57.jpg?v=1794943429",
      "d": "",
      "dAr": ""
     },
@@ -1360,7 +1376,7 @@
      "en": "Strawberry Mojito",
      "ar": "موهيتو فراولة",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9399.jpg?v=1763721475",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/2390a188-07c1-49ee-b2a8-0849a9e1d11e.jpg?v=1794943458",
      "d": "",
      "dAr": ""
     },
@@ -1384,7 +1400,7 @@
      "en": "Dragon Mojito",
      "ar": "موهيتو دراجون",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/7_11.jpg?v=1697448178",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/2390a188-07c1-49ee-b2a8-0849a9e1d11e_522a2d4c-a2c5-4788-9104-f511805d5e6d.jpg?v=1794943506",
      "d": "",
      "dAr": ""
     },
@@ -1400,7 +1416,7 @@
      "en": "Blue Ocean Mojito",
      "ar": "موهيتو بلو أوشن",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_03769649-8689-4938-8575-00494b4d729c.jpg?v=1764844397",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/6018e492-1485-4697-a57b-955ff19cc31e.jpg?v=1794943536",
      "d": "",
      "dAr": ""
     }
@@ -1481,24 +1497,24 @@
      "ar": "كوكتيل جيرارد",
      "p": 27,
      "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9576.jpg?v=1764599796",
-     "d": "",
-     "dAr": ""
+     "d": "A happy mix of strawberries and mango with vanilla ice cream and honey.",
+     "dAr": "مكس السعادة من حبات الفراولة والمانجا مع آيس كريم الفانيلا والعسل."
     },
     {
      "en": "Layered Cocktail",
      "ar": "كوكتيل طبقات",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9575.jpg?v=1764599455",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/d19336b4-0dde-4029-aa46-0879cd2ab048.jpg?v=1794740157",
+     "d": "A refreshing mix of fresh mango, avocado and strawberry juice.",
+     "dAr": "مزيج منعش من عصير المانجا والأفوكادو والفراولة الطازجة."
     },
     {
      "en": "Romando",
      "ar": "روماندو",
      "p": 27,
      "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9574.jpg?v=1764598312",
-     "d": "",
-     "dAr": ""
+     "d": "Fresh avocado juice with pomegranate seeds and honey.",
+     "dAr": "عصير الأفوكادو الطازج مع حبات الرمان والعسل."
     },
     {
      "en": "Pina Colada",
@@ -1512,23 +1528,23 @@
      "en": "Signature Cocktail",
      "ar": "الكوكتيل المميز",
      "p": 26,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/A8CC4E49-BD77-40A8-8A7D-25E2A6097DB5.jpg?v=1764602652",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/a8f96c79-a451-41a5-911a-acbb799ad799.jpg?v=1794741518",
+     "d": "Iced hibiscus with orange, pineapple and honey.",
+     "dAr": "مكس من الكركديه المثلج مع البرتقال والأناناس والعسل."
     },
     {
      "en": "Avocado",
      "ar": "أفوكادو",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/4_4.jpg?v=1697439858",
-     "d": "",
-     "dAr": ""
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/ee48a881-f200-47c7-8253-8249c8f72bae.jpg?v=1794741492",
+     "d": "Avocado with honey and pistachio.",
+     "dAr": "أفوكادو مع عسل وفستق حلبي."
     },
     {
      "en": "Carrot with Orange",
      "ar": "جزر مع برتقال",
      "p": 25,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/4_2_6d63286f-4dbd-4b3c-ae2b-ad4d2d487291.jpg?v=1697444552",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/52bbcea4-093a-404b-8dd3-ae5389791f86.jpg?v=1794741576",
      "d": "",
      "dAr": ""
     },
@@ -1536,7 +1552,7 @@
      "en": "Carrot Juice",
      "ar": "عصير جزر",
      "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/4_2.jpg?v=1697444521",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/16c537a4-edea-4418-b602-d3d481fb8e1f.jpg?v=1794741555",
      "d": "",
      "dAr": ""
     },
@@ -1544,7 +1560,7 @@
      "en": "Mango Juice",
      "ar": "عصير مانجو",
      "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/CD01AE38-2546-4C79-B89F-7375EAA1AAE6.jpg?v=1763589217",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/23af7999-00e5-4ca5-be85-056c74c94aa5.jpg?v=1794741758",
      "d": "",
      "dAr": ""
     },
@@ -1568,7 +1584,7 @@
      "en": "Pineapple Juice",
      "ar": "عصير أناناس",
      "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/pineapple22.jpg?v=1697178847",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/218cfd48-908f-4f3c-8c47-09b701940fbb.jpg?v=1794741849",
      "d": "",
      "dAr": ""
     },
@@ -1576,7 +1592,7 @@
      "en": "Fresh Banana Juice",
      "ar": "عصير موز طازج",
      "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/4_3.jpg?v=1697439930",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/c6cc8f07-6393-4ecf-a767-025d812a73ab.jpg?v=1794741876",
      "d": "",
      "dAr": ""
     },
@@ -1584,7 +1600,7 @@
      "en": "Green Apple Juice",
      "ar": "عصير تفاح أخضر",
      "p": 25,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/4_7.jpg?v=1697448796",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/4f1adae7-caf9-4147-8146-5db853a93ba3.jpg?v=1794741904",
      "d": "",
      "dAr": ""
     },
@@ -1592,7 +1608,7 @@
      "en": "Refreshing Lemon and Mint Juice",
      "ar": "عصير ليمون ونعناع منعش",
      "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/BB5FDAE7-6CD6-4281-9771-7FB18C8D6839.jpg?v=1763588958",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/389c5d8e-9a96-4eb7-9c94-50cfe34e1b67.jpg?v=1794741935",
      "d": "",
      "dAr": ""
     },
@@ -1600,7 +1616,7 @@
      "en": "Lemon Juice",
      "ar": "عصير ليمون",
      "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/FullSizeRender_c702f67a-7a16-4c54-8822-903f3756f3e0.jpg?v=1763589157",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/9d0c1663-3ea4-4c6b-ac23-5feecfae2338.jpg?v=1794741959",
      "d": "",
      "dAr": ""
     },
@@ -1608,7 +1624,7 @@
      "en": "Watermelon Juice",
      "ar": "عصير بطيخ",
      "p": 22,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/59462300-B482-49D2-82CE-5BA2BBC069CA.jpg?v=1763588844",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/54d4f769-367a-4501-943b-185b338495ac.jpg?v=1794741992",
      "d": "",
      "dAr": ""
     },
@@ -1616,7 +1632,7 @@
      "en": "Fresh Strawberry Juice",
      "ar": "عصير فراولة طازج",
      "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9414.jpg?v=1763588821",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/7e14785f-791e-4ccc-992f-ae54aa37e1e9.jpg?v=1794742019",
      "d": "",
      "dAr": ""
     }
@@ -1679,16 +1695,16 @@
     {
      "en": "Lemon Iced Tea",
      "ar": "شاي مثلج بالليمون",
-     "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/AF6172FA-A171-4423-8F23-C1F8CAC5C870.jpg?v=1726493962",
+     "p": 25,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/98534562-01e7-4833-9c7a-e60b8337ad7a.jpg?v=1794743801",
      "d": "",
      "dAr": ""
     },
     {
      "en": "Peach Iced Tea",
      "ar": "شاي مثلج بالخوخ",
-     "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/0EF69986-768A-44EF-A0E9-3F60B6CD6409.jpg?v=1726485091",
+     "p": 25,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/af4773e8-998b-4af7-9dc5-40a28e8e757f.jpg?v=1794743857",
      "d": "",
      "dAr": ""
     },
@@ -1696,7 +1712,7 @@
      "en": "Iced Shaken White Mocha",
      "ar": "آيس شيكن وايت موكا",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/BC40F671-C127-4C79-8EB6-B3C27A3E2346.jpg?v=1763589616",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/731fe343-a5e8-4c8e-9490-41c829dcc2e6.jpg?v=1794743883",
      "d": "",
      "dAr": ""
     },
@@ -1704,7 +1720,7 @@
      "en": "Iced Pistachio Latte",
      "ar": "آيس لاتيه بيستاشيو",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/09125E30-1727-4DF4-B318-0C8E1D7ABF73.jpg?v=1703618024",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/c4f5c41f-8fe0-4ab5-bc72-9d13e1f830d3.jpg?v=1794743913",
      "d": "",
      "dAr": ""
     },
@@ -1712,7 +1728,7 @@
      "en": "Iced Latte Cream",
      "ar": "آيس لاتيه كريمة",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/5E1838CD-C99C-49EC-87B4-60F523B8D00D.jpg?v=1703618223",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/9e3ef71c-9bc8-4f28-89be-2bc65867f04e.jpg?v=1794743944",
      "d": "",
      "dAr": ""
     },
@@ -1720,7 +1736,7 @@
      "en": "Iced Caramel Latte",
      "ar": "آيس كراميل لاتيه",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/33E529A3-F5DC-497E-9BFC-E3F449A1800D.jpg?v=1763589963",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/3d3b89bf-1142-45c7-b6e7-1d9432d4f760.jpg?v=1794743980",
      "d": "",
      "dAr": ""
     },
@@ -1728,7 +1744,7 @@
      "en": "Iced Rose Latte",
      "ar": "آيس روز لاتيه",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/icedroselatte27.jpg?v=1697179991",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/c454ab76-65db-40fe-b0a6-e1632291ec8a.jpg?v=1794744004",
      "d": "",
      "dAr": ""
     },
@@ -1736,7 +1752,7 @@
      "en": "Iced Spanish Latte",
      "ar": "آيس سبانش لاتيه",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/icespanishlatte27.jpg?v=1697180125",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/602c341f-c1d6-4d23-aa73-a3d46402320a.jpg?v=1794744031",
      "d": "",
      "dAr": ""
     },
@@ -1744,7 +1760,7 @@
      "en": "Iced Matcha Latte",
      "ar": "آيس ماتشا لاتيه",
      "p": 28,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-20240709-WA0000.jpg?v=1720526185",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/0c13a24f-cbab-48ca-9860-cf983de8b365.jpg?v=1794744055",
      "d": "",
      "dAr": ""
     },
@@ -1752,7 +1768,7 @@
      "en": "Iced Shaken",
      "ar": "آيس شيكن",
      "p": 24,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/iceshaken.jpg?v=1697180082",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/18f75cba-b486-4113-9e71-1ab28ded0abe.jpg?v=1794744082",
      "d": "",
      "dAr": ""
     },
@@ -1760,7 +1776,7 @@
      "en": "Iced Toffee Nuts",
      "ar": "آيس توفي ناتس",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/icedtoffeenuts2.jpg?v=1697546960",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/b6e9d506-d158-4290-b476-570a9ef01b4d.jpg?v=1794744112",
      "d": "",
      "dAr": ""
     },
@@ -1768,7 +1784,7 @@
      "en": "Slush Cappuccino",
      "ar": "سلاش كابتشينو",
      "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/62E41A48-CF48-4A8D-958E-7283FB033C18.jpg?v=1763590082",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/27e28000-a24c-422c-8865-630f00ae9c44.jpg?v=1794744137",
      "d": "",
      "dAr": ""
     },
@@ -1776,7 +1792,7 @@
      "en": "Iced Americano",
      "ar": "آيس أمريكانو",
      "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/iceamericano25.jpg?v=1697179812",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/d3dfdbc6-4568-43f9-b71c-3fb415a2d0eb.jpg?v=1794744159",
      "d": "",
      "dAr": ""
     },
@@ -1784,7 +1800,7 @@
      "en": "Iced Three Colour",
      "ar": "آيس ثري كلر",
      "p": 25,
-     "img": "",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/3650ee7f-f9b1-44ba-98df-1cf68cf887a3.jpg?v=1794744183",
      "d": "",
      "dAr": ""
     },
@@ -1792,15 +1808,7 @@
      "en": "Iced Latte",
      "ar": "آيس لاتيه",
      "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/9A6DA1D7-7A68-47E5-BDCA-C0632C85845E.jpg?v=1697467867",
-     "d": "",
-     "dAr": ""
-    },
-    {
-     "en": "Iced Tiramisu Latte",
-     "ar": "آيس لاتيه تيراميسو",
-     "p": 27,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/5E1838CD-C99C-49EC-87B4-60F523B8D00D.jpg?v=1703618223",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/b8fe15e2-4fd1-4bce-8ca2-f3a9a258259a.jpg?v=1794744209",
      "d": "",
      "dAr": ""
     },
@@ -1808,7 +1816,15 @@
      "en": "Acqua Panna Water 500ml",
      "ar": "مياه أكوا بانا 500 مل",
      "p": 8,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/7EC62E30-42AD-4184-8CE5-833059864247.webp?v=1763585726",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/bab9f3b4-55ed-4303-806b-a593591226b5.jpg?v=1794744235",
+     "d": "",
+     "dAr": ""
+    },
+    {
+     "en": "Iced Tiramisu Latte",
+     "ar": "آيس لاتيه تيراميسو",
+     "p": 27,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/30544e63-09db-4e1e-9a39-64920dd4fd02.jpg?v=1794744265",
      "d": "",
      "dAr": ""
     }
@@ -1824,7 +1840,7 @@
      "en": "Turkish Coffee",
      "ar": "قهوة تركية",
      "p": 18,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/284DC3C3-57B7-4C05-8E90-08D24F853D0E.jpg?v=1726483473",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/a719baf4-67b1-43aa-b5d4-add154c33e19.jpg?v=1794737975",
      "d": "",
      "dAr": ""
     },
@@ -1832,7 +1848,7 @@
      "en": "Spanish Latte",
      "ar": "سبانش لاتيه",
      "p": 22,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/D46E91EA-17EC-4807-B1A5-B28D37CFC93D.jpg?v=1726483427",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/3851f01f-3000-434f-8dba-a4bd6dc8e21a.jpg?v=1794738029",
      "d": "",
      "dAr": ""
     },
@@ -1840,7 +1856,7 @@
      "en": "Latte",
      "ar": "لاتيه",
      "p": 18,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/327A1C95-B5B4-4AE1-AE38-50A470F55B60.jpg?v=1763590427",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/7a725123-1216-46c6-b390-65814b947c45.jpg?v=1794738073",
      "d": "",
      "dAr": ""
     },
@@ -1848,7 +1864,7 @@
      "en": "Cappuccino",
      "ar": "كابتشينو",
      "p": 18,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9418.jpg?v=1763590459",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/abb03c62-6705-4749-8f87-938d9956d874.jpg?v=1794738104",
      "d": "",
      "dAr": ""
     },
@@ -1864,7 +1880,7 @@
      "en": "Americano",
      "ar": "أمريكانو",
      "p": 19,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/americano19.jpg?v=1697179020",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/2a72b5ed-4990-4b1f-9073-1c5298d81f67.jpg?v=1794738229",
      "d": "",
      "dAr": ""
     },
@@ -1872,7 +1888,7 @@
      "en": "Cardamom Cappuccino",
      "ar": "كابتشينو بالهيل",
      "p": 22,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/8CEA22AF-F560-4505-85D1-D3A9A2DA3882.jpg?v=1763590372",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/fa4a5a67-1f37-42c1-a4dd-1a6a2ebd54b8.jpg?v=1794738259",
      "d": "",
      "dAr": ""
     },
@@ -1880,7 +1896,7 @@
      "en": "Cinnamon Cappuccino",
      "ar": "كابتشينو بالقرفة",
      "p": 22,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/cinamoncappuccino22.jpg?v=1697446579",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/e0082db9-f766-40c9-ad74-28fe1a4ec2d2.jpg?v=1794738291",
      "d": "",
      "dAr": ""
     },
@@ -1888,7 +1904,7 @@
      "en": "Saffron Cappuccino",
      "ar": "كابتشينو بالزعفران",
      "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/A0AECF0B-55C0-40E0-B245-FC4B7C828863.jpg?v=1763590290",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/d2c81c88-8905-4f13-933d-a614e70227ed.jpg?v=1794738325",
      "d": "",
      "dAr": ""
     },
@@ -1896,7 +1912,7 @@
      "en": "Single Espresso",
      "ar": "إسبريسو سنجل",
      "p": 16,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9421.webp?v=1763592263",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/80d84cb7-00f1-4a6f-a962-e110fb581498.jpg?v=1794738361",
      "d": "",
      "dAr": ""
     },
@@ -1904,7 +1920,7 @@
      "en": "Double Espresso",
      "ar": "إسبريسو دوبل",
      "p": 20,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/3CF1E7E8-38C1-4B89-A0AA-C1F2384B9C4C.jpg?v=1697571711",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/96ece0b0-809a-4feb-992b-91da4057d139.jpg?v=1794738387",
      "d": "",
      "dAr": ""
     },
@@ -1912,7 +1928,7 @@
      "en": "Flat White",
      "ar": "فلات وايت",
      "p": 22,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/flatwhite2.jpg?v=1697179214",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/f319b11f-2650-4d10-be80-b5f82f20f1ea.jpg?v=1794739738",
      "d": "",
      "dAr": ""
     },
@@ -1920,7 +1936,7 @@
      "en": "Arabic and Saudi Coffee, Small",
      "ar": "قهوة عربية وسعودية، حجم صغير",
      "p": 22,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/0DD53939-7A54-4728-876B-E4FACFC217B0.png?v=1702748568",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/78f22072-4ab6-4b8f-a899-acc0ba2c24c1.jpg?v=1794739792",
      "d": "",
      "dAr": ""
     },
@@ -1928,7 +1944,7 @@
      "en": "Arabic and Saudi Coffee, Large",
      "ar": "قهوة عربية وسعودية، حجم كبير",
      "p": 25,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/B6FCCAA2-DDF6-446C-BA79-8D0BCB47C0BF.png?v=1702916266",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/f00d3dcc-1247-4a56-b366-954ba384d32f.jpg?v=1794739832",
      "d": "",
      "dAr": ""
     },
@@ -1936,7 +1952,7 @@
      "en": "Tiramisu Hot Chocolate",
      "ar": "تيراميسو هوت شوكولاتة",
      "p": 26,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9791.jpg?v=1766149956",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/79a779cd-690f-4d60-8b01-18c485304494.jpg?v=1794739861",
      "d": "",
      "dAr": ""
     },
@@ -1944,7 +1960,7 @@
      "en": "Hot Chocolate",
      "ar": "هوت شوكولاتة",
      "p": 23,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/54F927D4-69FA-458C-8983-8CB5103D2766.jpg?v=1763591526",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/ac522dc7-29b4-4a1d-ab26-636a9e875f48.jpg?v=1794739886",
      "d": "",
      "dAr": ""
     },
@@ -1952,7 +1968,7 @@
      "en": "Mate Drink",
      "ar": "مشروب المتة",
      "p": 15,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/IMG-9420.webp?v=1763590813",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/92e82a62-b084-49d4-8531-ca95ad1451df.jpg?v=1794739911",
      "d": "",
      "dAr": ""
     },
@@ -1960,7 +1976,7 @@
      "en": "Herbal Tea",
      "ar": "زهورات",
      "p": 15,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/4090FEC4-E2FD-4010-8BD6-C1E81849DB21.jpg?v=1702145743",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/6b9cd278-cb26-45e4-ae77-b645647c6716.jpg?v=1794739939",
      "d": "",
      "dAr": ""
     },
@@ -1968,7 +1984,7 @@
      "en": "Black Tea",
      "ar": "شاي أحمر",
      "p": 13,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/2023-10-16_17.13.04_7e8e94bd.jpg?v=1697470144",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/0c745b91-423d-41d5-ac6c-3de2672563f3.jpg?v=1794739969",
      "d": "",
      "dAr": ""
     },
@@ -1976,7 +1992,7 @@
      "en": "Green Tea",
      "ar": "شاي أخضر",
      "p": 13,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/2023-10-16_17.12.51_ff862ede.jpg?v=1697470118",
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/f25f3d51-1bbd-4066-a468-326656c1e579.jpg?v=1794740004",
      "d": "",
      "dAr": ""
     },
@@ -1985,8 +2001,8 @@
      "ar": "شاي مغربي",
      "p": 19,
      "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/6DAA3A5B-74A6-436A-9CFB-FC6AB1B694AD.jpg?v=1726483343",
-     "d": "",
-     "dAr": ""
+     "d": "Small 19 · Large 23 AED",
+     "dAr": "صغير 19 · كبير 23 د.إ"
     },
     {
      "en": "Decaf",
@@ -2097,14 +2113,30 @@
      "ar": "قهوة ثري كلر",
      "p": 18,
      "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/047338CF-D9BA-4BEE-8058-441E9B420607.jpg?v=1763592218",
-     "d": "",
-     "dAr": ""
+     "d": "Small 18 · Medium 18 · Large 22 AED",
+     "dAr": "صغير 18 · وسط 18 · كبير 22 د.إ"
     },
     {
      "en": "Tiramisu Latte",
      "ar": "لاتيه تيراميسو",
      "p": 25,
      "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/327A1C95-B5B4-4AE1-AE38-50A470F55B60.jpg?v=1763590427",
+     "d": "",
+     "dAr": ""
+    }
+   ]
+  },
+  {
+   "slug": "water",
+   "icon": "juice",
+   "en": "Water",
+   "ar": "المياه",
+   "items": [
+    {
+     "en": "Acqua Panna Water 500ml",
+     "ar": "مياه أكوا بانا 500 مل",
+     "p": 8,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/bab9f3b4-55ed-4303-806b-a593591226b5.jpg?v=1794744235",
      "d": "",
      "dAr": ""
     }
