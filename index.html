@@ -89,7 +89,9 @@ html[dir="rtl"] .display{font-family:var(--f-body);font-weight:900;letter-spacin
   border-bottom:1px solid rgba(200,151,63,.2)}
 .hd-top{display:flex;align-items:center;gap:12px;height:66px}
 .logo{display:flex;align-items:center;gap:10px;margin-inline-end:auto;min-width:0}
-.logo img{height:38px;width:auto}
+.logo img{height:44px;width:auto}
+/* when the logo image loads, the text name is kept only for screen readers */
+.logo img + b{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .logo b{font-family:var(--f-display);color:var(--cream);font-size:18px;letter-spacing:.05em;white-space:nowrap}
 html[dir="rtl"] .logo b{font-family:var(--f-body);font-weight:900;letter-spacing:0}
 .lang{display:flex;align-items:center;gap:6px;border:1px solid rgba(200,151,63,.5);
