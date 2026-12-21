@@ -795,14 +795,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/fd8721bf-6e62-4e80-b0c9-7cfccb118384.jpg?v=1794682393",
      "d": "",
      "dAr": ""
-    },
-    {
-     "en": "Tiramisu Frappe",
-     "ar": "فرابيه تيراميسو",
-     "p": 29,
-     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/8570ea46-cb80-4c07-9a2c-8b49e251121e.jpg?v=1796748034",
-     "d": "",
-     "dAr": ""
     }
    ]
   },
@@ -1825,6 +1817,14 @@
      "ar": "آيس لاتيه تيراميسو",
      "p": 27,
      "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/30544e63-09db-4e1e-9a39-64920dd4fd02.jpg?v=1794744265",
+     "d": "",
+     "dAr": ""
+    },
+    {
+     "en": "Tiramisu Frappe",
+     "ar": "فرابيه تيراميسو",
+     "p": 29,
+     "img": "https://cdn.shopify.com/s/files/1/0668/2669/8997/files/8570ea46-cb80-4c07-9a2c-8b49e251121e.jpg?v=1796748034",
      "d": "",
      "dAr": ""
     }
